@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Ghost Gallery</string>
+    <string name="hidden_gallery_title">Hidden Gallery</string>
+    <string name="recently_deleted_title">Recently Deleted</string>
+    <string name="settings_title">Settings</string>
+    <string name="permission_rationale">Ghost Gallery needs permission to view, organize, edit, and protect your photos and videos.</string>
+    <string name="allow_access">Allow Access</string>
+    <string name="empty_gallery_hint">No photos or videos found yet.</string>
+    <string name="empty_hidden_hint">Your Hidden Vault is empty.\nLong-press any item or tap More → Hide in the viewer.</string>
+    <string name="empty_recent_hint">No recently deleted items.\nItems moved to trash appear here for 30 days.</string>
+</resources>
